@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Smriti Sinha  
 
-🎓 **BTech CSE Student (3rd Year)** | 📍 Raipur, India  
+🎓 **BTech CSE Student (4rd Year)** | 📍 Raipur, India  
 💻 Aspiring **Software Engineer** | 🚀 Focused on Placements & Skill Building  
 
 ---
@@ -17,7 +17,8 @@
 
 ## 🚀 Tech Stack  
 
-### 💻 Languages  
+### 💻 Languages
+- html , css 
 - C++  
 - JavaScript  
 
